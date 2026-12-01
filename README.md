@@ -1,4 +1,4 @@
-# MAC 1 Final Project – Group 2
+# MAC 1 Final Project – Group 8
 
 ## Project Title
 **House Price Prediction Using Machine Learning Algorithms Based on Property Features**
